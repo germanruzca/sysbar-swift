@@ -1,0 +1,5 @@
+.build/
+SysBar.app/
+*.o
+*.d
+.DS_Store
